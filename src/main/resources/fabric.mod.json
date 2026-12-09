@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "autofish_minigame",
+  "version": "${version}",
+  "name": "AutoFish MiniGame",
+  "description": "Tu dong cau ca mini-game o xanh la ngau nhien (2-3 lan nhap), chay ca khi mo menu hoac chuyen tab.",
+  "authors": ["AutoFishDev"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.example.autofish.AutoFishMinigameClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
